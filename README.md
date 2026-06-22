@@ -29,8 +29,7 @@ DevOps / Tools | Git, GitHub, VS Code
 
 ## 📂 Highlighted Projects
 - **Zero‑Trust Behavioral System** → Flask app with risk‑based login, OTP verification, and file encryption/decryption.  
-- **Sentiment Insights** → ML + Flask app for text sentiment analysis.  
-- **Personal Blogging Platform API** → Backend project with Django + PostgreSQL.  
+- **Sentiment Insights** → ML + Flask app for text sentiment analysis.   
 - **DSA Hub** → Interactive platform to learn data structures (Stacks, Queues, Graphs).  
 
 ---
