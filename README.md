@@ -24,6 +24,8 @@ Frontend | HTML, CSS, JavaScript
 Data / ML | NumPy, Pandas, scikit‑learn  
 Databases | SQLite, PostgreSQL  
 DevOps / Tools | Git, GitHub, VS Code  
+Data Structures & Algorithms (DSA) 
+
 
 ---
 
