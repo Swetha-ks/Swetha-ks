@@ -42,8 +42,8 @@ DevOps / Tools | Git, GitHub, VS Code
 ---
 
 ## 🤝 Let’s Connect
-- [LinkedIn](linkedin.com/in/swetha-k-s-tech)  
-- [Email](swethak934@gmail.com)  
+- [linkedin.com/in/swetha-k-s-tech]
+- [swethak934@gmail.com] 
   
 
 ---
