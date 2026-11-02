@@ -2,53 +2,63 @@
 
 💻 Code is my craft.  
 🔐 Security is my principle.  
+📊 Analytics is my lens.  
 🌸 Lavender is my aesthetic.  
 
 ---
 
 ## 👩‍💻 About Me
-I’m Swetha — a developer passionate about **backend development, Flask, Django, and machine learning**.  
-I’ve completed my **Zero‑Trust Behavioral Security System**, a project that enforces risk‑based authentication, OTP verification, and file encryption.  
+I’m Swetha — a Software Engineer specializing in **backend development, data engineering pipelines, and statistical analysis**. I leverage framework technologies like **Django and Flask** alongside analytical stacks to build scalable, reliable, and user-centric software systems.
 
-Now, I’m focusing on **backend projects** — building APIs, secure authentication flows, and scalable systems with Django + Flask.  
-For me, coding is not just about logic; it’s about creating **secure, reliable, and user‑friendly experiences**.  
+Whether architecting **Zero-Trust security verification backends** or optimizing data workflows with relational database systems, I design clean code engineered to tackle real-world production constraints.
 
 ---
 
 ## 🛠️ Skills & Tech Stack
 **Domain** | **Technologies / Tools**  
 ---|---  
-Languages | Python, C, C++  
-Web / Backend | Flask, Django  
-Frontend | HTML, CSS, JavaScript  
-Data / ML | NumPy, Pandas, scikit‑learn  
-Databases | SQLite, PostgreSQL  
-DevOps / Tools | Git, GitHub, VS Code  
-Data Structures & Algorithms (DSA) 
-
+**Languages** | Python, C, C++  
+**Backend & Web** | Flask, Django, REST APIs, System Design  
+**Data & Analytics** | NumPy, Pandas, SciPy, scikit‑learn, Statistical Testing  
+**Databases** | PostgreSQL, SQLite, Core SQL Optimization  
+**DevOps & Tools** | Git, GitHub, Linux Environments, VS Code  
+**Core Theory** | Data Structures & Algorithms (DSA), System Security Principles  
 
 ---
 
-## 📂 Highlighted Projects
-- **Zero‑Trust Behavioral System** → Flask app with risk‑based login, OTP verification, and file encryption/decryption.  
-- **Sentiment Insights** → ML + Flask app for text sentiment analysis.   
-- **DSA Hub** → Interactive platform to learn data structures (Stacks, Queues, Graphs).  
+## 📂 Featured Engineering Projects
+
+### 📈 [Marketing Funnel & A/B Test Analytics](https://github.com)
+*Python, SQL (SQLite), SciPy, Matplotlib*
+- Engineered an end-to-end data evaluation engine tracking 60,000 top-of-funnel interactions to analyze D2C checkout behaviors.
+- Designed automated statistical testing frameworks including Two-Proportion Z-Tests, Welch's T-Tests, and **Bonferroni corrections** to control Type I error rates across mobile and desktop customer segments.
+- Built a robust SQLite analytics layer executing window functions (`LAG`, `FIRST_VALUE`) and conditional aggregations to isolate product drop-off points.
+
+### 🛒 [E-Commerce Sales & Customer Retention Lifecycle](https://github.com)
+*Python (Pandas/NumPy), Advanced SQL, Data Pipelines*
+- Developed a comprehensive data ingestion pipeline translating ~17,000 raw, messy transactions into clean operational schemas.
+- Implemented recursive business logic to handle extreme values, complex date misalignments, and structural typos.
+- Programmed advanced cohort analysis retention matrices and **RFM (Recency, Frequency, Monetary) segmentation** matrices using optimized SQL Common Table Expressions (CTEs) to expose revenue-driving clusters.
+
+### 🔐 [Zero‑Trust Behavioral Security System](https://github.com)
+*Flask, Cryptography, Risk-Based Auth*
+- Implemented an adaptive risk-based authentication system assessing real-time authorization threats.
+- Formulated custom middleware pipelines integrating dynamic Multi-Factor Authentication (OTP tokens) and secure file-system encryption keys.
 
 ---
 
-## 📊 GitHub Stats
-![Swetha’s GitHub stats](https://github-readme-stats.vercel.app/api?username=Swetha-ks&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Swetha-ks&layout=compact&theme=radical)  
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Swetha-ks&theme=radical)  
+## 📊 GitHub Analytics
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Swetha-ks&show_icons=true&theme=radical" alt="Swetha's GitHub stats" height="150px"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swetha-ks&layout=compact&theme=radical" alt="Top Languages" height="150px"/>
+</p>
 
 ---
 
-## 🤝 Let’s Connect
-- [linkedin.com/in/swetha-k-s-tech]
-- [swethak934@gmail.com] 
-  
+## 🤝 Let's Connect
+- **Email:** swethak934@gmail.com
+- **LinkedIn:** [linkedin.com/in/swetha-k-s-tech](https://linkedin.com)
 
 ---
+⭐ Thank you for stopping by! I am actively looking for **Software Engineering, Backend Development, and Associate Data Analyst** positions where I can write high-impact code.
 
-⭐ Thanks for visiting my profile!  
-Feel free to explore my repos or connect with me if you’d like to collaborate on **backend systems or ML projects**.
